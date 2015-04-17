@@ -1,1 +1,1 @@
-Welcome to the SistemaIng2 wiki!
+Bienvenido al proyecto "Sistema de pedidos y reportes"
