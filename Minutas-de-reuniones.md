@@ -1,1 +1,1 @@
--
+(14/04/2015) : Reunión virtual vía Skype, se analizaron correcciones sobre la entrega 1, se pautó la entrega 2, con los documentos que incluirá, más una descripción del uso de Pivotal Tracker
