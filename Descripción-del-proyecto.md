@@ -2,4 +2,5 @@ Se desarrollará un sistema denominado SPR (Sistema de pedidos y reportes) para 
  
 El proyecto constara de 3 tipo de miembros:
 * Scrum Master:
-* Diseñador del producto:
+* Dueño del producto:
+* Equipo:
