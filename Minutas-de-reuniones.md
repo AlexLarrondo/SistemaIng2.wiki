@@ -4,4 +4,6 @@
 
 * (07/04/2015) : Consulta de dudas sobre la entrega 1.  
 
-* (14/04/2015) : Reunión virtual vía Skype, se analizaron correcciones sobre la entrega 1, se pautó la entrega 2, con los documentos que incluirá, más una descripción del uso de Pivotal Tracker
+* (14/04/2015) : Se analizaron correcciones sobre la entrega 1, se pautó la entrega 2, con los documentos que incluirá, más una descripción del uso de Pivotal Tracker
+
+* (23/04/2015) : Se revisaron las posibles historias de usuarios y el modelo de datos
