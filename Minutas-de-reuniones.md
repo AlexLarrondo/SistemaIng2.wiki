@@ -7,3 +7,5 @@
 * (14/04/2015) : Se analizaron correcciones sobre la entrega 1, se pautó la entrega 2, con los documentos que incluirá, más una descripción del uso de Pivotal Tracker
 
 * (23/04/2015) : Se revisaron las posibles historias de usuarios y el modelo de datos
+
+* (28/04/2015) : Modificaciones al modelado de datos 1, se realizó planning poker, y pautamos el 1er sprint a realizar en 15 días.
