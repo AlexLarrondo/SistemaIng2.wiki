@@ -9,3 +9,13 @@
 * (23/04/2015) : Se revisaron las posibles historias de usuarios y el modelo de datos
 
 * (28/04/2015) : Modificaciones al modelado de datos 1, se realizó planning poker, y pautamos el 1er sprint a realizar en 15 días.
+
+* (30/04/2015) : Creación de bases de datos requeridas para el 1er demo. Comenzando con las primeras historias de usuarios.
+
+* (05/05/2015) : Charla sobre avances del 1er demo, el cliente requiere que los usuarios se registren con contraseña.
+
+* (06/05/2015) : Se realizó commit del primer avance, falta incluir todo lo referido a la contraseña de los usuarios requerida por el cliente y modificar interfaz gráfica
+
+* (08/05/2015) : Se crea la opción para modificar la contraseña en caso de que un usuario no la recuerde.
+
+* (11/05/2015) : Finalice detalles de interfaz gráfica y últimos detalles para presentar el primer demo.
