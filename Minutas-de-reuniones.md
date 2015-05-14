@@ -19,3 +19,7 @@
 * (08/05/2015) : Se crea la opción para modificar la contraseña en caso de que un usuario no la recuerde.
 
 * (11/05/2015) : Finalice detalles de interfaz gráfica y últimos detalles para presentar el primer demo.
+
+* (12/05/2015) : Prueba del primer demo del sistema, listo para mostrar al cliente. 14/05 reunión para planificar nuevo sprint.
+
+* (13/05/2015) : Muestra al cliente del demo, el cliente quedó conforme, lo única necesidad plateada es acceso rápido a Generar pedido. Commit del primer demo finalizado.
