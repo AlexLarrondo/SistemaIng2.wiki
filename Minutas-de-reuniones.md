@@ -23,3 +23,7 @@
 * (12/05/2015) : Prueba del primer demo del sistema, listo para mostrar al cliente. 14/05 reunión para planificar nuevo sprint.
 
 * (13/05/2015) : Muestra al cliente del demo, el cliente quedó conforme, lo única necesidad plateada es acceso rápido a Generar pedido. Commit del primer demo finalizado.
+
+* (14/05/2015) : Preparamos el 2do Sprint. Planing poker sobre las historias de usuarios que vamos a implementar en este Sprint. Entrega 2do Demo pautado para el 28/05.
+
+* (19/05/2015) : Nuevo modelado de datos subido a entrega 2. Aparece la entidad Proveedor. Avance sobre el sistema, nuevas tablas y relaciones en la Base de datos, primeras 4 historias de usuarios del 2do Sprint listas. Commit del avance.
