@@ -26,4 +26,12 @@
 
 * (14/05/2015) : Preparamos el 2do Sprint. Planing poker sobre las historias de usuarios que vamos a implementar en este Sprint. Entrega 2do Demo pautado para el 28/05.
 
-* (19/05/2015) : Nuevo modelado de datos subido a entrega 2. Aparece la entidad Proveedor. Avance sobre el sistema, nuevas tablas y relaciones en la Base de datos, primeras 4 historias de usuarios del 2do Sprint listas. Commit del avance.
+* (19/05/2015) : Nuevo modelado de datos subido a entrega 2. Aparece la entidad Proveedor. Avance sobre el sistema, nuevas tablas y relaciones en la Base de datos, primeras 4 historias de usuarios del 2do Sprint listas. Commit del avance. Nuevas historias de usuarios (Alta, baja, modificación Proveedores)
+
+* (21/05/2015) : Scrum diario, muestra y prueba de avances. Las primeras historias que se creían finalizadas fallan, tienen errores.
+
+* (28/05/2015) : Entrega 2do demo. No como se esperaba, tal vez la mala administración de los tiempos es lo que causa esto. Dos historias quedan rechazadas (Como encargado de mantenimiento quiero modificar un producto y Como usuario eliminado quiero volver a registrarme). Las demás historias del sprint son aceptadas. Aparece una nueva entidad "Eventos" para que el sistema se pueda aplicar a varios eventos y no solo al requerido por el cliente. Nuevas historias (Alta,Baja,Modificación Eventos). Rehacer modelado de datos. Historias rechazadas nueva entrega 02/06 más detalles que no se llegaron a completar.
+
+* (01/06/2015) : Muestra del 2do demo al cliente, el mismo queda conforme y plantea si es posible la necesidad de a partir de la ventana principal podemos abrir varias ventanas.
+
+* (02/06/2015) : Muestra de historias rechazadas, las mismas son aprobadas. Planing poker sobre historias de usuarios a implementar en la 3er demo. Surgen nuevas historias a partir de otras en algunos casos para reducir complejidad de alguna historia en particular (Por ejemplo generar pedido). En este sprint tenemos la historia de usuario tal vez mas importante del sistema, de la cual dependa su éxito o fracaso Fecha de entrega pautada. 16/06.
