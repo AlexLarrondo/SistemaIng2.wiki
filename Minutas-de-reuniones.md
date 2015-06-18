@@ -36,4 +36,8 @@
 
 * (02/06/2015) : Muestra de historias rechazadas, las mismas son aprobadas. Planing poker sobre historias de usuarios a implementar en la 3er demo. Surgen nuevas historias a partir de otras en algunos casos para reducir complejidad de alguna historia en particular (Por ejemplo generar pedido). En este sprint tenemos la historia de usuario tal vez mas importante del sistema, de la cual dependa su éxito o fracaso Fecha de entrega pautada. 16/06.
 
-* (11/06/2015) : Nuevo modelado de datos con la entidad Eventos en Entrega2. Commit del sistema. Primera historias listar para mostrar, dedicándole el tiempo a la de mayor complejidad. Scrum diario, miramos avances realizadas y por realizar
+* (11/06/2015) : Nuevo modelado de datos con la entidad Eventos en Entrega2. Commit del sistema. Primera historias listar para mostrar, dedicándole el tiempo a la de mayor complejidad. Scrum diario, miramos avances realizados y por realizar.
+
+* (16/06/2015) : Prueba del 3er demo, se aprobaron las primeras historias, se encontró un error en e alta de evento, no se pudo finalizar la prueba por problemas con la comunicación.
+
+* (18/06/2015) : Finalizamos la prueba del 3er demo. Se rechazó la baja de evento por la falta de un mensaje de confirmación.
