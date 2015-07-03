@@ -41,3 +41,7 @@
 * (16/06/2015) : Prueba del 3er demo, se aprobaron las primeras historias, se encontró un error en e alta de evento, no se pudo finalizar la prueba por problemas con la comunicación.
 
 * (18/06/2015) : Finalizamos la prueba del 3er demo. Se rechazó la baja de evento por la falta de un mensaje de confirmación.
+
+* (23/06/2015) : Planing poker sobre historias finales a desarrollar. Van a quedar historias a desarrollar para terminar el sistema. Entrega final 07/07/2015
+
+* (30/06/2015) : Scrum diario. Verificamos avances, vimos en que tenemos que avanzar. Quedan realizar pruebas de tickets en impresora y finalizar reportes.
