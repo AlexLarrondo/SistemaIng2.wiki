@@ -45,3 +45,7 @@
 * (23/06/2015) : Planing poker sobre historias finales a desarrollar. Van a quedar historias a desarrollar para terminar el sistema. Entrega final 07/07/2015
 
 * (30/06/2015) : Scrum diario. Verificamos avances, vimos en que tenemos que avanzar. Quedan realizar pruebas de tickets en impresora y finalizar reportes.
+
+* (07/07/2015) : 3er y última demo. Se encontraron varias fallas en la prueba. Jueves 16/07 queda pautado presentación del sistema final, con errores arreglados y prueba de ticket por controlador fiscal
+
+* (14/07/2015) : Trabajando en los errores, disponemos del controlador fiscal, pero lo que nos impide probarlo es no contar con adaptadores a usb 
