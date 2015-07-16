@@ -49,3 +49,7 @@
 * (07/07/2015) : 3er y última demo. Se encontraron varias fallas en la prueba. Jueves 16/07 queda pautado presentación del sistema final, con errores arreglados y prueba de ticket por controlador fiscal
 
 * (14/07/2015) : Trabajando en los errores, disponemos del controlador fiscal, pero lo que nos impide probarlo es no contar con adaptadores a usb 
+
+* (16/07/2015) : Presentación final, no se llegó a terminar el reporte por fechas y dio errores la anulación de tickets. Quedan por reparar los errores y terminar reporte para luego enviarlo.
+
+* (16/07/2015) : Se corrigieron los errores y se finalizó el reporte por fechas quedan el sistema terminado.
